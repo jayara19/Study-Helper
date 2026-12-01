@@ -82,7 +82,7 @@ git --version
 Open a terminal and run: 
 
 ```bash 
-git cline https://github.com/jayara19/Study-Helper.git
+git clone https://github.com/jayara19/Study-Helper.git
 ```
 
 ```bash 
