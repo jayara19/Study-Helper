@@ -30,6 +30,8 @@ The reward thresholds are currently measured in seconds in order to make testing
 
 ### System Diagram
 
+<img width="797" height="530" alt="StudyHelper drawio" src="https://github.com/user-attachments/assets/40b535c0-baaa-4357-999b-29ef5008631e" />
+
 
 ## Tech Stack
 
