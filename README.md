@@ -1,110 +1,111 @@
 # Study-Helper
 
-This is a Java-based study tracker that helps students stay motivated by rewarding them for completing study sessions. 
+This is a Java-based study tracker that helps students stay motivated by rewarding them for completing study sessions.
 
 ## The Problem
 
-Many studens struggle with finding the motivation to study and staying consistent with their study habits. I wanted to create a program that makes studying more interactive and rewarding. The goal of this Study Helper is to encourage students to study by giving them rewards based on how long they study. 
+Many students struggle with finding the motivation to study and staying consistent with their study habits. I wanted to create a program that makes studying more interactive and rewarding. The goal of Study Helper is to encourage students to study by giving them rewards based on how long they study.
 
-## How it Works 
+## How It Works
 
-1. the user enters the subject they wish to study.
-2. The user enters a short journal entry about their study goals. 
-3. THe user starts the study timer by pressing ENTER.
-4. When the user finishes studying, they press ENTER.
-5. The program records the study sesson.
-6. After three sessions, the calculates rewards based on the duration of each session. 
-
+1. The user enters the subject they wish to study.
+2. The user enters a short journal entry about their study goals.
+3. The user starts the study timer by pressing ENTER.
+4. When the user finishes studying, they press ENTER again.
+5. The program records the study session.
+6. After three sessions, the program calculates rewards based on the duration of each session.
 
 The goal is to eventually allow users to spend their rewards on flowers and decorations in order to build their own virtual garden.
 
-### Reward System 
+### Reward System
 
-| Study Duration (Seconds) | Reward   |
-|-------------------------------------|
-| 60 or more               | Gold     |
-| 45-59                    | Silver   |
-| 25-44                    | Bronze   |
-| Less than 25             | No Reward|
+| Study Duration (Seconds) | Reward |
+| --- | --- |
+| 60 or more | Gold |
+| 45-59 | Silver |
+| 25-44 | Bronze |
+| Less than 25 | No Reward |
 
-The reward thresholds are currently measured in seconds in order to make testing the program easier. 
+The reward thresholds are currently measured in seconds in order to make testing the program easier.
 
-### System Diagram 
+### System Diagram
 
+![System Diagram](diagram.png)
 
-## Tech Stack 
+## Tech Stack
 
-### Programming Language 
+### Programming Language
 
 - Java
 
-### Libraries
+### Libraries and Built-in Java Methods
 
 - java.util.Scanner: Handles user input.
 - java.util.ArrayList: Stores study sessions.
 - java.time.LocalDate: Records the date of each study session.
 - System.currentTimeMillis(): Tracks the duration of a study session.
-- Thread.sleep(): Controls how often the timer updates. 
+- Thread.sleep(): Controls how often the timer updates.
 
-### External Tools 
+### External Tools
 
 - Visual Studio Code: Used to write and test the program.
 - Git: Used for version control.
-- GitHub: Used to store the repo and track project progress. 
+- GitHub: Used to store the repository and track project progress.
 
 ### Data Storage
 
-The program currently uses an ArrayList to temporarily store study sessions. Each session is represented by a StudySession object that contains the subject, duration, jounral entry, and date. 
+The program currently uses an ArrayList to temporarily store study sessions. Each session is represented by a StudySession object that contains the subject, duration, journal entry, and date.
 
-The sessions are cleared after each set of three sessions. Permanent storage using text files is a planned future feature. 
+The sessions are cleared after each set of three sessions. Permanent storage using text files is a planned future feature.
 
 ## Setup Instructions
 
 ### Step 1: Install the Required Software
 
-Make sure the following software is installed: 
+Make sure the following software is installed:
 
 - Java Development Kit (JDK)
 - Git
 
-Visual Studio Code can also be used in order to edit and run the program, but it is not required. 
+Visual Studio Code can also be used to edit and run the program, but it is not required.
 
 To check that Java and Git are installed, run:
 
-```bash 
+```bash
 java -version
-javac -verison 
+javac -version
 git --version
 ```
 
-### Step 2: Clone the Respository
+### Step 2: Clone the Repository
 
-Open a terminal and run: 
+Open a terminal and run:
 
-```bash 
+```bash
 git clone https://github.com/jayara19/Study-Helper.git
 ```
 
-```bash 
+### Step 3: Open the Project Directory
+
+```bash
 cd Study-Helper
 ```
 
-
-### Step 4 : Compile the Program
+### Step 4: Compile the Program
 
 ```bash
 javac StudyApp.java
 ```
 
-### Step 5 : Run the Program
+### Step 5: Run the Program
 
-```bash 
-java studyApp
+```bash
+java StudyApp
 ```
 
 ### Step 6: Use the Program
 
-Follow the instructions displayed in the terminal. Enter a subject and jounral entry, start the timer, and press ENTER when you finish studying. 
+Follow the instructions displayed in the terminal. Enter a subject and journal entry, start the timer, and press ENTER when you finish studying.
 
 ### Example Input and Output
 
@@ -128,8 +129,7 @@ Session Complete!
 Stored! (1/3)
 ```
 
-After completing three study sessions, the program displays
-the rewards earned for each session.
+After completing three study sessions, the program displays the rewards earned for each session.
 
 ```text
 === SET COMPLETE ===
@@ -140,32 +140,28 @@ English → Bronze
 Start a new set? Press ENTER to continue or type 'no' to exit.
 ```
 
-
-
 ## Roadmap
 
-- [x] Create the GitHub Repository
+- [x] Create the GitHub repository
 - [x] Create the initial project plan
 - [x] Design the system architecture
 - [x] Implement the Java study tracking program
 - [x] Allow users to enter a subject
 - [x] Allow users to enter a journal entry
 - [x] Implement a study session timer
-- [x] Record the duration and date of each study session 
+- [x] Record the duration and date of each study session
 - [x] Store study sessions using an ArrayList
-- [x] Group study sessions using an ArrayList
+- [x] Group study sessions into sets of three
 - [x] Implement Gold, Silver, and Bronze rewards
 - [ ] Implement an interactive main menu
 - [ ] Implement a reward points balance
 - [ ] Create a flower and decoration shop
 - [ ] Allow users to purchase items using reward points
 - [ ] Create an inventory system
-- [ ] save and load user progress using text files
+- [ ] Save and load user progress using text files
 - [ ] Implement study statistics
 - [ ] Develop a graphical user interface
 
 ## Demo
 
-
-
-
+[Watch my project walkthrough](YOUR_VIDEO_LINK)
