@@ -30,7 +30,6 @@ The reward thresholds are currently measured in seconds in order to make testing
 
 ### System Diagram
 
-![System Diagram](diagram.png)
 
 ## Tech Stack
 
@@ -164,4 +163,3 @@ Start a new set? Press ENTER to continue or type 'no' to exit.
 
 ## Demo
 
-[Watch my project walkthrough](YOUR_VIDEO_LINK)
