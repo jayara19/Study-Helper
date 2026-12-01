@@ -155,14 +155,14 @@ Start a new set? Press ENTER to continue or type 'no' to exit.
 - [x] Store study sessions using an ArrayList
 - [x] Group study sessions using an ArrayList
 - [x] Implement Gold, Silver, and Bronze rewards
-- [] Implement an interacteive main menu
-- [] Implement a reward points balance
-- [] Create a flower and decoration shop
-- [] Allow users to purchase items using reward points
-- [] Create an inventory system
-- [] save and load user progress using text files
-- [] Implement study statistics
-- [] Develop a graphical user interface
+- [ ] Implement an interactive main menu
+- [ ] Implement a reward points balance
+- [ ] Create a flower and decoration shop
+- [ ] Allow users to purchase items using reward points
+- [ ] Create an inventory system
+- [ ] save and load user progress using text files
+- [ ] Implement study statistics
+- [ ] Develop a graphical user interface
 
 ## Demo
 
